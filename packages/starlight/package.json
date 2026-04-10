@@ -191,7 +191,7 @@
     "@playwright/test": "^1.45.0",
     "@types/node": "^18.16.19",
     "@vitest/coverage-v8": "^3.0.5",
-    "astro": "^5.6.1",
+    "astro": "^5.18.1",
     "linkedom": "^0.18.4",
     "vitest": "^3.0.5"
   },
@@ -210,7 +210,7 @@
     "hast-util-to-string": "^3.0.0",
     "hastscript": "^9.0.0",
     "i18next": "^23.11.5",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "klona": "^2.0.6",
     "magic-string": "^0.30.17",
     "mdast-util-directive": "^3.0.0",
